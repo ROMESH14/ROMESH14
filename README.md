@@ -17,6 +17,12 @@
 </p>
 
 <p align="center">
+  <img src="./assets/activity.svg" width="100%" alt="My activity" />
+  <br/>
+  <img src="https://raw.githubusercontent.com/ROMESH14/ROMESH14/output/snake-purple.svg" width="100%" alt="Contribution snake" />
+</p>
+
+<p align="center">
   <a href="https://github.com/ROMESH14?tab=repositories"><img src="./assets/projects.svg" width="100%" alt="Featured projects" /></a>
 </p>
 
