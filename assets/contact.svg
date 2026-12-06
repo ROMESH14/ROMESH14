@@ -4,20 +4,27 @@
   <style>
     .t{font-family:'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#f4f5fb} .m{font-family:'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#9aa3bd}
     .mono{font-family:'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace} .lab{font-family:'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#a99bff;font-weight:600;letter-spacing:1.6px}
+  @keyframes fu{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    .fu{animation:fu .8s ease-out both}
+    @keyframes pulse{0%,100%{opacity:.85;transform:scale(1)}50%{opacity:1;transform:scale(1.05)}}
+    .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 4s ease-in-out infinite}
+    @keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+    .tw{animation:tw 1.6s ease-in-out infinite}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
   </style>
 </defs>
 <rect width="1000" height="230" rx="18" fill="url(#bg)"/>
 <text x="60" y="58" font-size="12" class="lab">LET’S WORK TOGETHER</text>
-<text x="60" y="96" font-size="28" font-weight="600" class="t">Have a project in mind?</text>
+<text x="60" y="96" font-size="28" font-weight="600" class="t fu">Have a project in mind?</text>
 <text x="60" y="128" font-size="14.5" class="m">I’m always open to new projects, internships and collaborations.</text>
 <text x="60" y="150" font-size="14.5" class="m">Let’s build something great together.</text>
 <line x1="640" y1="40" x2="640" y2="170" stroke="#232a4d"/>
 <text x="680" y="58" font-size="12" class="lab">GET IN TOUCH</text>
-<rect x="680" y="76" width="44" height="44" rx="9" fill="#151a3a" stroke="#6d5df6" stroke-opacity="0.6"/><path d="M702 109 c-7 -8 -9 -12 -9 -16 a9 9 0 0 1 18 0 c0 4 -2 8 -9 16z" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="702" cy="93" r="3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect class="pulse" x="680" y="76" width="44" height="44" rx="9" fill="#151a3a" stroke="#6d5df6" stroke-opacity="0.6"/><path d="M702 109 c-7 -8 -9 -12 -9 -16 a9 9 0 0 1 18 0 c0 4 -2 8 -9 16z" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="702" cy="93" r="3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="736" y="104" font-size="15" class="t">Sri Lanka</text>
-<rect x="680" y="128" width="44" height="44" rx="9" fill="#151a3a" stroke="#6d5df6" stroke-opacity="0.6"/>
+<rect class="pulse" style="animation-delay:2s" x="680" y="128" width="44" height="44" rx="9" fill="#151a3a" stroke="#6d5df6" stroke-opacity="0.6"/>
 <path d="M690 141 h24 v18 h-24 z M690 141 l12 10 l12 -10" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
 <text x="736" y="156" font-size="14" class="t">dondeegalageromesh@gmail.com</text>
 <line x1="60" y1="190" x2="940" y2="190" stroke="#232a4d"/>
 <text x="60" y="214" font-size="12.5" class="m">© 2026 Romesh Chamal</text>
-<text x="940" y="214" text-anchor="end" font-size="12.5" class="m">Made with <tspan fill="#ef4444">♥</tspan> in Sri Lanka</text></svg>
+<text x="940" y="214" text-anchor="end" font-size="12.5" class="m">Made with <tspan fill="#ef4444" class="tw">♥</tspan> in Sri Lanka</text></svg>
