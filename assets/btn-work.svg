@@ -4,5 +4,10 @@
   <style>
     .t{font-family:'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#f4f5fb} .m{font-family:'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#9aa3bd}
     .mono{font-family:'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace} .lab{font-family:'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#a99bff;font-weight:600;letter-spacing:1.6px}
+  @keyframes sweep{0%{transform:translateX(-80px)}60%,100%{transform:translateX(240px)}}
+    .sweep{animation:sweep 3s ease-in-out infinite}
+    @media (prefers-reduced-motion:reduce){.sweep{animation:none;opacity:0}}
   </style>
-</defs><rect width="170" height="46" rx="8" fill="url(#pg)"/><text x="85" y="29" text-anchor="middle" font-size="15" font-weight="600" class="t">View My Work  ↗</text></svg>
+<clipPath id="bc"><rect width="170" height="46" rx="8"/></clipPath>
+  <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs><rect width="170" height="46" rx="8" fill="url(#pg)"/><g clip-path="url(#bc)"><rect class="sweep" x="0" y="-10" width="60" height="66" fill="url(#sh)" transform="skewX(-20)"/></g><text x="85" y="29" text-anchor="middle" font-size="15" font-weight="600" class="t">View My Work  ↗</text></svg>
