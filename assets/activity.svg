@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120"><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e1f"/><stop offset="1" stop-color="#0e1330"/></linearGradient>
+  <linearGradient id="pg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d5df6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+  <style>.t{font-family:'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#f4f5fb} .lab{font-family:'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#a99bff;font-weight:600;letter-spacing:1.6px}</style>
+</defs>
+<rect width="1000" height="120" rx="18" fill="url(#bg)"/>
+<text x="500" y="48" text-anchor="middle" font-size="12" class="lab">MY ACTIVITY</text>
+<text x="500" y="82" text-anchor="middle" font-size="26" font-weight="600" class="t">Contribution Journey</text>
+<rect x="478" y="94" width="44" height="3" rx="1.5" fill="url(#pg)"/>
+</svg>
